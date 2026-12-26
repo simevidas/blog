@@ -4,11 +4,34 @@
   <subtitle>I’m interested in HTML, CSS, and making the web less annoying</subtitle>
   <link href="https://xn--ime-zza.eu/feed.xml" rel="self"/>
   <link href="https://šime.eu/"/>
-  <updated>2026-02-15T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <id>https://šime.eu/</id>
   <author>
     <name>Šime Vidas</name>
   </author>
+  <entry>
+    <title>Task-first web design</title>
+    <link href="https://xn--ime-zza.eu/6/"/>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <id>https://xn--ime-zza.eu/6/</id>
+    <content xml:lang="en" type="html">&lt;p&gt;Recently I came across &lt;a href=&quot;https://kvartovi.hr/&quot;&gt;kvartovi.hr&lt;/a&gt;; it’s a website that allows citizens of Zagreb (Croatia’s capital) to quickly get informed about the decisions that are made at meetings of the local self-government (local committees and city district councils).&lt;/p&gt;
+&lt;p&gt;But when I first visited this website, I was overwhelmed by all the text, the menus, the tools, the options. I consider this a problem. I know that this type of website “good” (good for democracy, society, etc.) — I think it’s called &lt;a href=&quot;https://en.wikipedia.org/wiki/Civic_technology&quot;&gt;civic tech&lt;/a&gt; — but the first-visit user experience just wasn’t good (IMO).&lt;/p&gt;
+&lt;p&gt;So I thought to myself, What would be the optimal first-visit experience for this exact website?&lt;/p&gt;
+&lt;p&gt;Well, the visitor may not know the exact name of their local committee or city district. Maybe they’re not sure. (This was true for me personally.) Therefore, having the user type this name into a search field or select it from a dropdown is not optimal. What would be better?&lt;/p&gt;
+&lt;p&gt;How about a big map of Zagreb? And the user places a pin on the map (approximately) where they live. Ok, what should the website do then? What could the user want most first? How about side-by-side summaries of the latest meetings of both levels of local self-government (local committee and city district council)?&lt;/p&gt;
+&lt;p&gt;That would be a pretty good first-visit flow:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;user opens website&lt;/li&gt;
+&lt;li&gt;user “pins” the map&lt;/li&gt;
+&lt;li&gt;user reads latest meeting summaries &lt;em&gt;for them&lt;/em&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;So I sent the developer of that website an email message with this idea, and they implemented it. It’s better now. Hurray! (I still have 100 other suggestions, but that’s probably just my ADHD acting up.)&lt;/p&gt;
+&lt;p&gt;This is what I like to call “task-first web design”. (Is there a better name for this? Tell me on Mastodon.) You as the developer think to yourself, What is the main task or tasks that my visitor could or may want to accomplish on my website? And then you specifically create the website design that makes this process as quick and easy as possible. The goal is to give the user the “main value” first, whatever that is; or at least a taste of it. Once the user has accomplished this task and gotten value out of it, you can guide them to other tasks, things that they can or might want to do next.&lt;/p&gt;
+&lt;p&gt;This is especially useful for complex websites that offer lots of tools. Just giving the user such a website is too risky. Some users may get confused about what to do or how to do it, or overwhelmed by all the text, menus and options. So it’s a good idea to guide the user through their first task. That way we maximize the chances that &lt;em&gt;every&lt;/em&gt; visitor will accomplish something and get some value from our website.&lt;/p&gt;
+&lt;p&gt;P.S. Notice how on this website that you’re currently on (my blog), there is no website header, no sidebars, no main menu. The website starts directly with the blog post, and there is nothing else around it. I created this design (if you can even call it that) three years ago, so I wasn’t creating a “task-first web design”, but it’s the same philosophy.&lt;/p&gt;
+&lt;p&gt;When somebody visits my blog post, I want them to read it. That’s the “first task”. I don’t want them to do anything else. I don’t want them to be distracted by anything else. I don’t want them to even know my name (whoops, it’s in the domain name). If the visitor stops reading the blog post halfway through and closes the tab, that’s fine. But if they reach the end of the blog post (scrolling is the most natural and effortless user action on the web), then I can offer them another “task”, e.g., to read one of my other blog posts.&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>The dialogs on your website should probably not be taller than 539px</title>
     <link href="https://xn--ime-zza.eu/5/"/>

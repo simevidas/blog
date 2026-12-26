@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // remove trailing slashes from page URLs
+      if (location.href.slice(-1) === '/') {
+        history.replaceState(null, '', location.href.slice(0, -1));
+      }
+    </script>
+    <meta name="viewport" content="width=device-width" />
+    <title>Task-first web design</title>
+    <meta name="description" content="I’m interested in HTML, CSS, and making the web less annoying" />
+    <meta name="generator" content="Eleventy" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="me" href="https://mastodon.social/@simevidas" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/nnfx-light.min.css"
+    />
+    <link
+      rel="stylesheet"
+      media="screen and (prefers-color-scheme: dark)"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/nnfx-dark.min.css"
+    />
+    <link
+      rel="alternate"
+      href="/feed.xml"
+      title="Šime’s blog feed"
+      type="application/atom+xml"
+    />
+  </head>
+  <body>
+    <div id="page">
+      <main>
+<h1>Task-first web design</h1>
+<p><time datetime="2026-12-26">December 26, 2026</time></p>
+<p>Recently I came across <a href="https://kvartovi.hr/">kvartovi.hr</a>; it’s a website that allows citizens of Zagreb (Croatia’s capital) to quickly get informed about the decisions that are made at meetings of the local self-government (local committees and city district councils).</p>
+<p>But when I first visited this website, I was overwhelmed by all the text, the menus, the tools, the options. I consider this a problem. I know that this type of website “good” (good for democracy, society, etc.) — I think it’s called <a href="https://en.wikipedia.org/wiki/Civic_technology">civic tech</a> — but the first-visit user experience just wasn’t good (IMO).</p>
+<p>So I thought to myself, What would be the optimal first-visit experience for this exact website?</p>
+<p>Well, the visitor may not know the exact name of their local committee or city district. Maybe they’re not sure. (This was true for me personally.) Therefore, having the user type this name into a search field or select it from a dropdown is not optimal. What would be better?</p>
+<p>How about a big map of Zagreb? And the user places a pin on the map (approximately) where they live. Ok, what should the website do then? What could the user want most first? How about side-by-side summaries of the latest meetings of both levels of local self-government (local committee and city district council)?</p>
+<p>That would be a pretty good first-visit flow:</p>
+<ol>
+<li>user opens website</li>
+<li>user “pins” the map</li>
+<li>user reads latest meeting summaries <em>for them</em></li>
+</ol>
+<p>So I sent the developer of that website an email message with this idea, and they implemented it. It’s better now. Hurray! (I still have 100 other suggestions, but that’s probably just my ADHD acting up.)</p>
+<p>This is what I like to call “task-first web design”. (Is there a better name for this? Tell me on Mastodon.) You as the developer think to yourself, What is the main task or tasks that my visitor could or may want to accomplish on my website? And then you specifically create the website design that makes this process as quick and easy as possible. The goal is to give the user the “main value” first, whatever that is; or at least a taste of it. Once the user has accomplished this task and gotten value out of it, you can guide them to other tasks, things that they can or might want to do next.</p>
+<p>This is especially useful for complex websites that offer lots of tools. Just giving the user such a website is too risky. Some users may get confused about what to do or how to do it, or overwhelmed by all the text, menus and options. So it’s a good idea to guide the user through their first task. That way we maximize the chances that <em>every</em> visitor will accomplish something and get some value from our website.</p>
+<p>P.S. Notice how on this website that you’re currently on (my blog), there is no website header, no sidebars, no main menu. The website starts directly with the blog post, and there is nothing else around it. I created this design (if you can even call it that) three years ago, so I wasn’t creating a “task-first web design”, but it’s the same philosophy.</p>
+<p>When somebody visits my blog post, I want them to read it. That’s the “first task”. I don’t want them to do anything else. I don’t want them to be distracted by anything else. I don’t want them to even know my name (whoops, it’s in the domain name). If the visitor stops reading the blog post halfway through and closes the tab, that’s fine. But if they reach the end of the blog post (scrolling is the most natural and effortless user action on the web), then I can offer them another “task”, e.g., to read one of my other blog posts.</p>
+
+<p><a href="https://mastodon.social/@simevidas/">Reply on Mastodon</a></p></main>
+      <nav>
+        <h2>All blog posts</h2>
+        <p>
+          <a href="/feed.xml">RSS feed</a>
+        </p>
+        <ol reversed>
+          
+          <li>
+            <a href="/6/">Task-first web design</a>
+          </li>
+          
+          <li>
+            <a href="/5/">The dialogs on your website should probably not be taller than 539px</a>
+          </li>
+          
+          <li>
+            <a href="/4/">How to make horizontal scrolling work well in Android browsers</a>
+          </li>
+          
+          <li>
+            <a href="/3/">Why I use Firefox</a>
+          </li>
+          
+          <li>
+            <a href="/2/">24 seconds to view the product images on Amazon’s website</a>
+          </li>
+          
+          <li>
+            <a href="/1/">Websites shouldn’t reject passwords generated by browsers</a>
+          </li>
+          
+        </ol>
+      </nav>
+    </div>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"
+    ></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        hljs.highlightAll();
+      });
+    </script>
+  </body>
+</html>
